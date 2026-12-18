@@ -15,3 +15,7 @@ Sandy Shores is een kleine plaats in de woestijn. Trevor woont hier en veel van 
 ## Mount Chiliad
 
 Mount Chiliad is een grote berg in het noorden van de kaart. Spelers kunnen de berg beklimmen en genieten van het uitzicht.
+
+## Paleto Bay
+
+Paleto Bay is een klein dorp in het noorden van de spelwereld. Het ligt dicht bij de zee en de bergen. In dit dorp vindt ook een belangrijke bankoverval plaats.
